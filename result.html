@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ผลการคำนวณภาษี</title>
+</head>
+<body>
+    <h1>{{ type }}</h1>
+    <ul>
+        {% for key, value in result.items() %}
+            <li>{{ key }}: {{ value }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">กลับหน้าแรก</a>
+</body>
+</html>
